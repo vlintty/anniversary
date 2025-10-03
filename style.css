@@ -1,0 +1,170 @@
+body {
+  margin: 0;
+  font-family: 'Playfair Display', serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background: pink;
+  overflow: hidden;
+}
+
+.container {
+  text-align: center;
+  animation: fadeIn 1s ease;
+}
+
+.hello-img {
+  width: 200px;
+  margin-bottom: 20px;
+}
+
+h1 {
+  font-size: 2rem;
+  color: #ff4081;
+}
+
+.buttons {
+  margin-top: 20px;
+}
+
+.btn {
+  background: #ff80ab;
+  border: none;
+  padding: 12px 24px;
+  margin: 10px;
+  border-radius: 12px;
+  font-size: 1.2rem;
+  color: white;
+  cursor: pointer;
+  transition: 0.3s;
+}
+.btn:hover {
+  transform: scale(1.1);
+  background: #f50057;
+}
+
+#response {
+  font-size: 1.5rem;
+  color: #ff4081;
+  margin-top: 20px;
+}
+
+.hidden {
+  display: none;
+}
+
+@keyframes fadeIn {
+  from {opacity: 0;}
+  to {opacity: 1;}
+}
+
+/* Halaman 2 */
+.page {
+  display: none;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  position: relative;
+  background: pink; /* biar luarannya pink aja */
+}
+
+.letter {
+  position: relative;
+  width: 90%;
+  max-width: 800px;
+}
+
+.letter img.bg {
+  width: 100%;
+  display: block;
+}
+
+/* area teks di dalam kertas */
+.paper {
+  position: absolute;
+  top: 12%;         
+  left: 50%;
+  transform: translateX(-50%);
+  width: 70%;        
+  height: 70%;       
+  overflow-y: auto;
+  padding: 15px;
+  font-family: 'Playfair Display', serif;  /* elegan */
+  font-size: 0.9rem;  /* lebih kecil */
+  line-height: 1.6;
+  text-align: justify;
+  color: #000;
+}
+
+/* animasi mesin ketik */
+.paper p {
+  border-right: 2px solid #000;    /* cursor */
+  white-space: pre-wrap;           /* teks bisa turun ke baris berikutnya */
+  overflow: hidden;
+  display: block;                  /* biar paragraf normal */
+  width: 0ch;                      /* mulai dari 0 karakter */
+  animation: typing 12s steps(120, end) forwards, blink 0.75s step-end infinite;
+}
+
+/* animasi ketik */
+@keyframes typing {
+  from { width: 0ch; }
+  to { width: 120ch; }   /* jumlah karakter teks, bisa kamu sesuaikan */
+}
+
+/* animasi cursor blink */
+@keyframes blink {
+  50% { border-color: transparent; }
+}
+
+
+/* tombol musik */
+.music-control {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  background: rgba(255, 128, 171, 0.9);
+  color: white;
+  border: none;
+  padding: 10px 15px;
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 1rem;
+  z-index: 10;
+}
+
+
+/* kursor ketikan */
+.typewriter .paper p {
+  border-right: 2px solid #000;
+  white-space: nowrap;
+  overflow: hidden;
+  width: 0;
+  animation: typing 4s steps(40, end) forwards, blink 0.75s step-end infinite;
+}
+
+@keyframes typing {
+  from { width: 0; }
+  to { width: 100%; }
+}
+
+@keyframes blink {
+  50% { border-color: transparent; }
+}
+
+/* tombol musik */
+.music-control {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  background: rgba(255, 128, 171, 0.9);
+  color: white;
+  border: none;
+  padding: 10px 15px;
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 1rem;
+  z-index: 10;
+}
+

@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Anniversary 💖</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bitcount+Prop+Double+Ink:wght@100..900&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=SUSE+Mono:ital,wght@0,100..800;1,100..800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container" id="page1">
+    <img src="img/askhello.png" alt="Hello Kitty" class="hello-img">
+    <h1>Do you love me? 💕</h1>
+    <div class="buttons">
+      <button class="btn" onclick="answerYes()">Yes</button>
+      <button class="btn" onclick="answerNo()">No</button>
+    </div>
+    <p id="response"></p>
+  </div>
+
+  <!-- Halaman ke-2 -->
+<div class="page hidden" id="page2">
+  <button class="music-control" onclick="toggleMusic()">🔊 Music</button>
+
+  <div class="letter">
+    <img src="img/memobg.png" alt="Memo Background" class="bg">
+    <div class="paper">
+      <p id="typedText">
+Happy 1st Anniversary, my love. Though miles and oceans stand between us, my heart has never felt closer to anyone than it does with you. 
+You have filled my days with laughter, comfort, and the kind of love that does not fade with distance. 
+
+Thank you for loving me so deeply, for respecting me, for being patient and kind in every moment we share. 
+You have shown me that true love is not measured by how often we can hold hands, but by how deeply we hold each other in our hearts. 
+
+I love you endlessly, and I cannot wait for the day when distance no longer exists between us. 
+Until then, every beat of my heart belongs to you.
+      </p>
+    </div>
+  </div>
+
+  <audio id="bgMusic" loop>
+  <source src="audio/kingston.mp3" type="audio/mpeg">
+</audio>
+
+</div>
+
+  <script src="script.js"></script>
+</body>
+</html>
